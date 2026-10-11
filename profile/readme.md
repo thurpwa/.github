@@ -82,7 +82,7 @@ Além de muitas outras bandas. ❤👨🏻‍🎤
 
 * 🌐 [https://www.iceveilstudios.com](https://www.iceveilstudios.com)
 * 🎮 https://iceveilstudios.itch.io
-* 📷 Instagram: **@thur_pwa**
+* 📷 Instagram: **@thurpwa**
 
 ---
 
