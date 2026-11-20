@@ -1,89 +1,151 @@
-# 👋 Olá, eu sou o thur!
+# thurpwa
 
-💻 **Full Stack Developer • Game Developer • Founder of Iceveil Studios!**
+**Independent Software & Game Developer**
 
-Sou desenvolvedor full stack com foco em **PHP, SQL e JavaScript**, além de trabalhar com desenvolvimento de jogos utilizando **CopperCube**. Gosto de criar sistemas leves, interfaces funcionais e experiências digitais com identidade própria.
+I'm an independent developer focused on building software, games, and interactive experiences. I enjoy exploring different areas of development, solving technical problems, and turning ideas into functional projects.
 
-Atualmente também estudo **Python** e **Lua**, e estou aprendendo **C** e **C++** para aprofundar meus conhecimentos em programação e desenvolvimento de software.
-
-> **“Atrás do véu, toda verdade tem um preço.”**
+I believe good software should be practical, lightweight, and built with purpose.
 
 ---
 
-## 🚀 Sobre mim
+## About Me
 
-* 💻 Desenvolvedor **Full Stack**
-* 🕹️ Desenvolvedor de jogos com **CopperCube**
-* 🧠 Interessado em arquitetura de sistemas, narrativa interativa e design de experiência
-* 📚 Estudando **Python**, **Lua**, **C** e **C++**
-* 🧊 Fundador da **Iceveil Studios**
-* 📍 Maranhão, Brasil
+- Founder of **Iceveil Studios**.
+- Independent software and game developer.
+- Interested in systems programming, game development, and web technologies.
+- Passionate about creating desktop applications and development tools.
+- Interested in storytelling, interactive narratives, and player-driven experiences.
+- Always experimenting with new ideas and improving existing projects.
 
----
+I enjoy working on projects from the ground up, understanding how things work, and having control over the technical decisions behind them.
 
-## 🛠️ Tecnologias e ferramentas
+## Projects
 
-### Linguagens
+### Iceveil Studios
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge\&logo=lua\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
+My independent development studio, founded in 2022 and restructured in 2024.
 
-### Web
+Iceveil Studios focuses on software development, games, digital experiences, and independent projects.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+Website: https://www.iceveilstudios.com
 
-### Ferramentas
+### Iceveil Code Lite (ICL)
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge\&logo=cloudflare\&logoColor=white)
+A lightweight desktop code editor designed with simplicity, performance, and productivity in mind.
 
----
+- Native Windows application.
+- Developed in C++.
+- Syntax highlighting powered by Scintilla and Lexilla.
+- Support for multiple programming languages.
+- Integrated development tools and FTP functionality.
+- GitHub integration and ongoing improvements.
 
-## 🎮 Projeto em destaque
+### Iceveil Version Control (IVC)
 
-### 🎭 The Final Dream — Reimagined
+An independent version control system developed as part of the Iceveil ecosystem.
 
-Jogo de terror psicológico desenvolvido com **CopperCube**, focado em atmosfera, narrativa e escolhas invisíveis.
+The project aims to provide its own repository format, command-line interface, and graphical interface, without depending on Git.
 
----
+### The Final Dream
 
-## 🧊 Iceveil Studios
+A psychological horror game project developed using CopperCube.
 
-Estúdio independente dedicado a experiências imersivas, histórias profundas e projetos com identidade visual marcante.
+Focused on atmosphere, mystery, environmental storytelling, and meaningful experiences.
 
-🌐 **Site:** https://www.iceveilstudios.com
+### Mathverse
 
----
+An educational 3D game concept that combines mathematics and interactive environments.
 
-## 📚 Atualmente estudando
-
-* Estruturas de dados em **C**
-* Programação orientada a objetos em **C++**
-* Algoritmos e lógica de programação
-* Integração de sistemas web com APIs
+The idea is to make learning more engaging through exploration and gameplay.
 
 ---
 
-## 🎵 Fora do código
+## Technologies & Tools
 
-Quando não estou programando, geralmente estou ouvindo **Foo Fighters**, **The Beatles**, **Scorpions**, **Guns N’ Roses**, **Stoned Hare** ou **Red Hot Chili Peppers**.
-Além de muitas outras bandas. ❤👨🏻‍🎤
+### Programming Languages
+
+- C++
+- JavaScript
+- PHP
+- HTML5
+- CSS3
+- JSON
+
+### Development
+
+- C++17
+- Win32 API
+- CMake
+- MinGW / GCC
+- Scintilla
+- Lexilla
+- libcurl
+
+### Game Development
+
+- Roblox Studio
+- Lua
+- CopperCube
+- Three.js
+
+### Web Development
+
+- Vanilla JavaScript
+- PHP
+- JSON-based systems
+- REST APIs
+- Responsive web development
 
 ---
 
-## 📫 Contato
+## Areas of Interest
 
-* 🌐 [https://www.iceveilstudios.com](https://www.iceveilstudios.com)
-* 🎮 https://iceveilstudios.itch.io
-* 📷 Instagram: **@thurpwa**
+- Desktop software development
+- Systems programming
+- Game development
+- Web applications
+- Developer tools
+- Version control systems
+- Interactive storytelling
+- Software architecture
+- Performance optimization
 
 ---
 
-⭐ **Obrigado por visitar meu perfil!**
+## Development Philosophy
+
+I value practical solutions, simplicity, and understanding what happens behind the scenes.
+
+I prefer building things that solve actual problems instead of adding complexity just for the sake of it.
+
+Some principles I appreciate:
+
+- Lightweight over unnecessarily complicated.
+- Functionality over decoration.
+- Control over unnecessary dependencies.
+- Creativity without sacrificing usability.
+- Continuous improvement through experimentation.
+
+---
+
+## Beyond Code
+
+Technology isn't my only interest.
+
+I'm also interested in music, storytelling, creative writing, and the artistic side of game development.
+
+I enjoy rock music, particularly Foo Fighters, The Beatles, Scorpions, Guns N' Roses, and Red Hot Chili Peppers.
+
+I believe that technical work and creativity can complement each other.
+
+---
+
+## Connect
+
+- **GitHub:** https://github.com/thurpwa
+- **Iceveil Studios:** https://www.iceveilstudios.com
+- **International Website:** https://www.iceveilstudios.com
+
+---
+
+*Building ideas into reality, one project at a time.*
