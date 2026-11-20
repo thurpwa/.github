@@ -144,7 +144,7 @@ I believe that technical work and creativity can complement each other.
 
 - **GitHub:** https://github.com/thurpwa
 - **Iceveil Studios:** https://www.iceveilstudios.com
-- **International Website:** https://www.iceveilstudios.com
+- **Instagram:** https://www.instagram.com/thurpwa
 
 ---
 
