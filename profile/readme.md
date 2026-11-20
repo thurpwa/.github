@@ -70,6 +70,8 @@ The idea is to make learning more engaging through exploration and gameplay.
 - HTML5
 - CSS3
 - JSON
+- Python
+- SQL
 
 ### Development
 
