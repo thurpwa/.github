@@ -1,153 +1,113 @@
-# thurpwa
+<div align="center">
 
-**Independent Software & Game Developer**
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=79C0FF&center=true&vCenter=true&width=680&lines=Independent+developer.;Founder+of+Iceveil+Studios.;Building+software+and+interactive+experiences." alt="Typing introduction" />
 
-I'm an independent developer focused on building software, games, and interactive experiences. I enjoy exploring different areas of development, solving technical problems, and turning ideas into functional projects.
+  <h1>thurpwa</h1>
 
-I believe good software should be practical, lightweight, and built with purpose.
+  <p>
+    <strong>Developer · Game Creator · Founder of Iceveil Studios</strong>
+  </p>
 
----
+  <p>
+    I build software, games and digital experiences with a focus on creativity,
+    practical engineering and meaningful details.
+  </p>
 
-## About Me
+  <p>
+    <a href="https://www.iceveilstudios.com/">ICEVEIL STUDIOS</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/thurpwa">INSTAGRAM</a>
+  </p>
 
-- Founder of **Iceveil Studios**.
-- Independent software and game developer.
-- Interested in systems programming, game development, and web technologies.
-- Passionate about creating desktop applications and development tools.
-- Interested in storytelling, interactive narratives, and player-driven experiences.
-- Always experimenting with new ideas and improving existing projects.
+  <img src="https://img.shields.io/badge/INDEPENDENT_DEVELOPER-0D1117?style=flat-square&labelColor=0D1117&color=79C0FF" alt="Independent developer" />
+  <img src="https://img.shields.io/badge/ICEVEIL_STUDIOS-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Iceveil Studios" />
 
-I enjoy working on projects from the ground up, understanding how things work, and having control over the technical decisions behind them.
-
-## Projects
-
-### Iceveil Studios
-
-My independent development studio, founded in 2022 and restructured in 2024.
-
-Iceveil Studios focuses on software development, games, digital experiences, and independent projects.
-
-Website: https://www.iceveilstudios.com
-
-### Iceveil Code Lite (ICL)
-
-A lightweight desktop code editor designed with simplicity, performance, and productivity in mind.
-
-- Native Windows application.
-- Developed in C++.
-- Syntax highlighting powered by Scintilla and Lexilla.
-- Support for multiple programming languages.
-- Integrated development tools and FTP functionality.
-- GitHub integration and ongoing improvements.
-
-### Iceveil Version Control (IVC)
-
-An independent version control system developed as part of the Iceveil ecosystem.
-
-The project aims to provide its own repository format, command-line interface, and graphical interface, without depending on Git.
-
-### The Final Dream
-
-A psychological horror game project developed using CopperCube.
-
-Focused on atmosphere, mystery, environmental storytelling, and meaningful experiences.
-
-### Mathverse
-
-An educational 3D game concept that combines mathematics and interactive environments.
-
-The idea is to make learning more engaging through exploration and gameplay.
+</div>
 
 ---
 
-## Technologies & Tools
+### `01 / ABOUT`
 
-### Programming Languages
+I'm an independent developer interested in building things from the ground up - from desktop software and web systems to games and interactive experiences.
 
-- C++
-- JavaScript
-- PHP
-- HTML5
-- CSS3
-- JSON
-- Python
-- SQL
+I lead **Iceveil Studios**, an independent creative and software development studio. I value clear ideas, thoughtful design and code that solves real problems.
 
-### Development
+### `02 / CURRENT FOCUS`
 
-- C++17
-- Win32 API
-- CMake
-- MinGW / GCC
-- Scintilla
-- Lexilla
-- libcurl
+- **Iceveil Code Lite** - a lightweight desktop code editor for Windows.
+- **Iceveil Version Control** - an independent version control system and workflow.
+- **Game development** - interactive worlds, narrative design and player-driven experiences.
+- **Web development** - practical websites, systems and APIs.
 
-### Game Development
+### `03 / MAIN TECHNOLOGIES`
 
-- Roblox Studio
-- Lua
-- CopperCube
-- Three.js
+<div align="center">
 
-### Web Development
+  <p><strong>CORE STACK</strong></p>
 
-- Vanilla JavaScript
-- PHP
-- JSON-based systems
-- REST APIs
-- Responsive web development
+  <img src="https://skillicons.dev/icons?i=c,cpp,php,nodejs,html,css,js&theme=dark" alt="C, C++, PHP, Node.js, HTML, CSS and JavaScript" />
 
----
+  <p><strong>ALSO WORKING WITH</strong></p>
 
-## Areas of Interest
+  <img src="https://skillicons.dev/icons?i=python,lua,bash&theme=dark" alt="Python, Lua and Bash / terminal" />
 
-- Desktop software development
-- Systems programming
-- Game development
-- Web applications
-- Developer tools
-- Version control systems
-- Interactive storytelling
-- Software architecture
-- Performance optimization
+  <br />
 
----
+  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=sqlite&logoColor=79C0FF" alt="SQL" />
+  <img src="https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=79C0FF" alt="MariaDB" />
+  <img src="https://img.shields.io/badge/Terminal-0D1117?style=for-the-badge&logo=windows-terminal&logoColor=79C0FF" alt="Terminal" />
 
-## Development Philosophy
+  <p><sub>A hand-picked overview of the technologies I use and explore - not a ranking based on public repository data.</sub></p>
 
-I value practical solutions, simplicity, and understanding what happens behind the scenes.
+</div>
 
-I prefer building things that solve actual problems instead of adding complexity just for the sake of it.
+### `04 / GITHUB ACTIVITY`
 
-Some principles I appreciate:
+<div align="center">
 
-- Lightweight over unnecessarily complicated.
-- Functionality over decoration.
-- Control over unnecessary dependencies.
-- Creativity without sacrificing usability.
-- Continuous improvement through experimentation.
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thurpwa&show_icons=true&include_all_commits=true&hide_border=true&border_radius=8&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=79C0FF&ring_color=79C0FF" alt="GitHub statistics and contributions" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=thurpwa&hide_border=true&border_radius=8&background=0D1117&ring=79C0FF&fire=79C0FF&currStreakLabel=E6EDF3&sideLabels=9DA7B3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681" alt="GitHub current streak, longest streak and total contributions" />
 
----
+  <br /><br />
 
-## Beyond Code
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=thurpwa&bg_color=0D1117&color=9DA7B3&line=79C0FF&point=E6EDF3&area=true&area_color=79C0FF&hide_border=true&radius=8" alt="GitHub contribution activity graph" />
 
-Technology isn't my only interest.
+  <p><sub>Contribution activity may depend on GitHub visibility settings and each statistics service.</sub></p>
 
-I'm also interested in music, storytelling, creative writing, and the artistic side of game development.
+</div>
 
-I enjoy rock music, particularly Foo Fighters, The Beatles, Scorpions, Guns N' Roses, and Red Hot Chili Peppers.
+### `05 / TERMINAL SESSION`
 
-I believe that technical work and creativity can complement each other.
+<div align="center">
+
+```bash
+thurpwa@iceveil:~$ whoami
+independent developer
+
+thurpwa@iceveil:~$ working-on
+software, games and web experiences
+
+thurpwa@iceveil:~$ status
+building something meaningful...
+```
+
+</div>
+
+### `06 / PRINCIPLES`
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/01-Build_with_purpose-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Build with purpose" />
+  <img src="https://img.shields.io/badge/02-Keep_it_independent-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Keep it independent" />
+  <img src="https://img.shields.io/badge/03-Care_about_the_details-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Care about the details" />
+  <img src="https://img.shields.io/badge/04-Make_it_memorable-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Make something worth remembering" />
+
+</div>
 
 ---
 
-## Connect
+<div align="center">
 
-- **GitHub:** https://github.com/thurpwa
-- **Iceveil Studios:** https://www.iceveilstudios.com
-- **Instagram:** https://www.instagram.com/thurpwa
+  <sub>ICEVEIL STUDIOS · INDEPENDENT BY DESIGN</sub>
 
----
-
-*Building ideas into reality, one project at a time.*
+</div>
