@@ -38,7 +38,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://iceveil.com.br"><img src="https://img.shields.io/badge/iceveil.com.br-0B1F33?style=for-the-badge" alt="Iceveil Studios" /></a>
+  <a href="https://thurpwa.iceveil.com.br"><img src="https://img.shields.io/badge/thurpwa.iceveil.com.br-0B1F33?style=for-the-badge" alt="Iceveil Studios" /></a>
   <a href="https://iceveilstudios.com/websites"><img src="https://img.shields.io/badge/iceveilstudios.com-12395B?style=for-the-badge" alt="Sites and software" /></a>
 </p>
 
