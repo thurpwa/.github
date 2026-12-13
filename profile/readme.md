@@ -1,113 +1,45 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm thur.</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=79C0FF&center=true&vCenter=true&width=680&lines=Independent+developer.;Founder+of+Iceveil+Studios.;Building+software+and+interactive+experiences." alt="Typing introduction" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-  <h1>thurpwa</h1>
+## 📌 About Me
+- 🧊 Founder of **Iceveil Studios**
+- 🎮 Web, Software & Game eveloper: immersive stories, emotional impact and choices with consequence
+- 🌐 I build lightweight websites and systems with PHP, JavaScript and JSON
+- 🛠️ I also make native Windows tools in C++
+- 🇧🇷 Based in Brazil
 
-  <p>
-    <strong>Developer · Game Creator · Founder of Iceveil Studios</strong>
-  </p>
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=thurpwa&theme=github-dark&mode=dark" alt="thurpwa's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=thurpwa&theme=nightowl&hide_border=true&cache_seconds=86400" alt="thurpwa's GitHub Streak" width="49%" />
+</p>
 
-  <p>
-    I build software, games and digital experiences with a focus on creativity,
-    practical engineering and meaningful details.
-  </p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=thurpwa&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=thurpwa&theme=github-dark&mode=dark" alt="thurpwa's Activity Graph" />
+</p>
 
-  <p>
-    <a href="https://www.iceveilstudios.com/">ICEVEIL STUDIOS</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/thurpwa">INSTAGRAM</a>
-  </p>
+## 🛠️ Languages & Tools
 
-  <img src="https://img.shields.io/badge/INDEPENDENT_DEVELOPER-0D1117?style=flat-square&labelColor=0D1117&color=79C0FF" alt="Independent developer" />
-  <img src="https://img.shields.io/badge/ICEVEIL_STUDIOS-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Iceveil Studios" />
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" width="48" height="48" /></p>
 
-</div>
+> ## Web
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" alt="jQuery" width="48" height="48" /></p>
 
----
+> ## Data
+<p align="center"><img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" /> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /></p>
 
-### `01 / ABOUT`
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" /> <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Roblox Studio" /> <img src="https://img.shields.io/badge/CopperCube-B87333?style=for-the-badge" alt="CopperCube" /> <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" /></p>
 
-I'm an independent developer interested in building things from the ground up - from desktop software and web systems to games and interactive experiences.
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://iceveil.com.br"><img src="https://img.shields.io/badge/iceveil.com.br-0B1F33?style=for-the-badge" alt="Iceveil Studios" /></a>
+  <a href="https://iceveilstudios.com/websites"><img src="https://img.shields.io/badge/iceveilstudios.com-12395B?style=for-the-badge" alt="Sites and software" /></a>
+</p>
 
-I lead **Iceveil Studios**, an independent creative and software development studio. I value clear ideas, thoughtful design and code that solves real problems.
-
-### `02 / CURRENT FOCUS`
-
-- **Iceveil Code Lite** - a lightweight desktop code editor for Windows.
-- **Iceveil Version Control** - an independent version control system and workflow.
-- **Game development** - interactive worlds, narrative design and player-driven experiences.
-- **Web development** - practical websites, systems and APIs.
-
-### `03 / MAIN TECHNOLOGIES`
-
-<div align="center">
-
-  <p><strong>CORE STACK</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=c,cpp,php,nodejs,html,css,js&theme=dark" alt="C, C++, PHP, Node.js, HTML, CSS and JavaScript" />
-
-  <p><strong>ALSO WORKING WITH</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=python,lua,bash&theme=dark" alt="Python, Lua and Bash / terminal" />
-
-  <br />
-
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=sqlite&logoColor=79C0FF" alt="SQL" />
-  <img src="https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=79C0FF" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/Terminal-0D1117?style=for-the-badge&logo=windows-terminal&logoColor=79C0FF" alt="Terminal" />
-
-  <p><sub>A hand-picked overview of the technologies I use and explore - not a ranking based on public repository data.</sub></p>
-
-</div>
-
-### `04 / GITHUB ACTIVITY`
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thurpwa&show_icons=true&include_all_commits=true&hide_border=true&border_radius=8&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=79C0FF&ring_color=79C0FF" alt="GitHub statistics and contributions" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=thurpwa&hide_border=true&border_radius=8&background=0D1117&ring=79C0FF&fire=79C0FF&currStreakLabel=E6EDF3&sideLabels=9DA7B3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681" alt="GitHub current streak, longest streak and total contributions" />
-
-  <br /><br />
-
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=thurpwa&bg_color=0D1117&color=9DA7B3&line=79C0FF&point=E6EDF3&area=true&area_color=79C0FF&hide_border=true&radius=8" alt="GitHub contribution activity graph" />
-
-  <p><sub>Contribution activity may depend on GitHub visibility settings and each statistics service.</sub></p>
-
-</div>
-
-### `05 / TERMINAL SESSION`
-
-<div align="center">
-
-```bash
-thurpwa@iceveil:~$ whoami
-independent developer
-
-thurpwa@iceveil:~$ working-on
-software, games and web experiences
-
-thurpwa@iceveil:~$ status
-building something meaningful...
-```
-
-</div>
-
-### `06 / PRINCIPLES`
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/01-Build_with_purpose-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Build with purpose" />
-  <img src="https://img.shields.io/badge/02-Keep_it_independent-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Keep it independent" />
-  <img src="https://img.shields.io/badge/03-Care_about_the_details-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Care about the details" />
-  <img src="https://img.shields.io/badge/04-Make_it_memorable-0D1117?style=flat-square&labelColor=0D1117&color=30363D" alt="Make something worth remembering" />
-
-</div>
-
----
-
-<div align="center">
-
-  <sub>ICEVEIL STUDIOS · INDEPENDENT BY DESIGN</sub>
-
-</div>
+<p align="center"><sub>thur. · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
